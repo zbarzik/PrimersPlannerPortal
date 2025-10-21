@@ -6,6 +6,7 @@ class Param(object):
         self.defaultValue = defaultValue
         self.inputType = inputType
         self.minVal = minVal
+        self.medVal = medVal
         self.maxVal = maxVal
         self.regExp = regExp
         
